@@ -8,7 +8,7 @@
   ],
   "sites": [
     {
-      "key": "裤佬片单",
+      "key": "片单",
       "name": "片单",
       "type": 3,
       "api": "csp_Douban",
@@ -28,13 +28,13 @@
       "key": "2",
       "name": "聚合",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/supermaxzw/tvbox-config@main/juhe.py"
+      "api": "https://cdn.jsdelivr.net/gh/supermaxzw/tvbox-config@d3211238e8d7aaac58966b3607c7a307d6a422fd/juhe.py"
     },
     {
       "key": "3",
       "name": "体育",
       "type": 1,
-      "api": "https://ty.jsnzkpg.de5.net/t4.json"
+      "api": "https://tvbox-live-filter.zwmax200419.workers.dev/sports.json"
     },
     {
       "key": "4",
