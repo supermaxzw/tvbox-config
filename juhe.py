@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 裤佬独家6合1聚合直播 - 抖音、快手、B站、虎牙、斗鱼、酷狗
+# 6合1聚合直播 - 抖音、快手、B站、虎牙、斗鱼、酷狗
 import json
 import re
 import sys
@@ -396,7 +396,7 @@ class Spider(Spider):
             vod = self.buildvod(
                 vod_name=f"抖音直播 - {rid}",
                 vod_content='欢迎观看抖音直播',
-                vod_play_from='👖裤佬独家聚合-抖音专线',
+                vod_play_from='聚合直播-抖音专线',
                 vod_play_url=f"高清直播${play_url}"
             )
             return vod
@@ -804,7 +804,7 @@ class Spider(Spider):
             vod = self.buildvod(
                 vod_name=f"B站直播 - {room_id}",
                 vod_content='欢迎观看哔哩直播',
-                vod_play_from='👖裤佬独家聚合-哔哩专线'
+                vod_play_from='聚合直播-哔哩专线'
             )
 
             streams = data['data'].get('playurl_info', {}).get('playurl', {}).get('stream', [])
@@ -938,7 +938,7 @@ class Spider(Spider):
             
             for cdn_idx, cdn in enumerate(cdn_list[:3]):
                 cdn_name = cdn['cdn']
-                line_names.append(f"👖裤佬独家聚合-线路{cdn_idx + 1}({cdn_name})")
+                line_names.append(f"聚合直播-线路{cdn_idx + 1}({cdn_name})")
                 
                 qualities = []
                 for rate in sorted_rates:
@@ -1097,7 +1097,7 @@ class Spider(Spider):
             encoded_session = self.e64(json.dumps(session_info))
             encoded_qualities = self.e64(json.dumps(qualities))
             
-            vod['vod_play_from'] = '👖裤佬独家聚合-斗鱼直播'
+            vod['vod_play_from'] = '聚合直播-斗鱼直播'
             vod['vod_play_url'] = f"{vname}${ids[0]}@@{encoded_qualities}@@{encoded_session}"
             
             return vod
@@ -1139,7 +1139,7 @@ class Spider(Spider):
                 vod_actor=info.get('anchor_name', ''),
                 vod_remarks='直播中' if info.get('is_live') else '未开播',
                 vod_content='欢迎观看快手直播',
-                vod_play_from='👖裤佬独家聚合-快手直播',
+                vod_play_from='聚合直播-快手直播',
                 vod_play_url=play_url
             )
             return vod
@@ -1183,7 +1183,7 @@ class Spider(Spider):
                 vod_pic=pic,
                 vod_actor=nickname,
                 vod_content=f"酷狗直播 房间号：{room_id}",
-                vod_play_from="👖裤佬独家聚合-酷狗直播",
+                vod_play_from="聚合直播-酷狗直播",
                 vod_play_url=f"直播${play_url}" if play_url else f"未开播${self.excepturl}"
             )
             return vod
