@@ -16,7 +16,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://jsnz.pages.dev/f/e8cd0ee0.txt"
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/supermaxzw/tvbox-config/main/ext.json"
     },
     {
       "key": "1",
@@ -28,7 +28,7 @@
       "key": "2",
       "name": "👖聚合",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/4df9fb60.py"
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/supermaxzw/tvbox-config/main/juhe.py"
     },
     {
       "key": "3",
@@ -58,7 +58,7 @@
       "key": "7",
       "name": "👖采集",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/72b7239d.py"
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/supermaxzw/tvbox-config/main/caiji.py"
     },
     {
       "key": "8",
