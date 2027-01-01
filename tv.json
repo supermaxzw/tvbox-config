@@ -1,7 +1,8 @@
 {
+  "wallpaper": "https://tvbox-live-filter.zwmax200419.workers.dev/wallpaper.jpg",
   "lives": [
     {
-      "name": "IPTV直播",
+      "name": "Max直播",
       "type": 0,
       "url": "https://tvbox-live-filter.zwmax200419.workers.dev/live.m3u"
     }
